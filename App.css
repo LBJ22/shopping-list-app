@@ -1,0 +1,158 @@
+:root {
+  --input-background: #e6e6e6;
+  --app-background: #535353;
+  --list-color: #e6e6e6;
+
+  --meat-color: #e21d2c;
+  --dairy-color: #01abfe;
+  --fruit-color: #4bd56c;
+  --other-color: yellow;
+}
+
+/* giving everything a border for now */
+* {
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+/* body styling */
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 50px;
+  font-size: 16px;
+}
+
+/* styling for the container of the shopping list */
+.app-container {
+  border: 1px solid black;
+  border-radius: 5px;
+  padding: 20px 5px 20px 5px;  
+  width: 40vw;
+  /* create a shadow for it as well */
+  box-shadow: 10px 10px var(--input-background);
+  background-color: var(--app-background);
+  color: var(--list-color);
+}
+
+/* styling for the category container */
+.category-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+}
+.category-button {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 25%;
+  height: 50px;
+  padding: 0 15px 0 15px;
+  cursor: pointer;
+  background-color: var(--input-background);
+  color: var(--app-background);
+  border-radius: 5px 5px 0px 0px;
+}
+.chosen-category {
+  background-color: var(--app-background);
+  color: var(--input-background);
+}
+#meat {
+  border-bottom: 4px solid var(--meat-color);
+}
+#dairy {
+  border-bottom: 4px solid var(--dairy-color);
+}
+#fruit {
+  border-bottom: 4px solid var(--fruit-color);
+}
+#other {
+  border-bottom: 4px solid var(--other-color);
+}
+
+/* styling for the input and the add button */
+#input-container {
+  border-radius: 5px;
+  width: 100%;
+  border: none;
+  background-color: var(--input-background);
+  color: var(--app-background);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+#item-input {
+  padding: 10px 10px 10px 10px;
+  border-radius: 0px 0px 5px 5px;
+  width: 85%;
+  border: none;
+  outline-style: none;
+  background-color: var(--input-background);
+  color: var(--app-background);
+}
+#item-input:active {
+  outline-style: none;
+}
+#add-btn {
+  padding: 10px 5px 10px 5px;
+  cursor: pointer;
+  border-radius: 0 5px 5px 0;
+  width: 15%;
+  border: none;
+  color: var(--app-background);
+  background-color: var(--input-background);
+}
+
+/* styling for the list and list items */
+#shopping-list-container {
+  list-style: none;
+  padding-left: 0;
+}
+.list-items {
+  padding: 5px;
+  border-bottom: 1px solid var(--list-color);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 5px;
+}
+.ticked {
+  opacity: 0.6;
+}
+
+/* icon styling */
+.plus-icon {
+  font-size: 20px;
+  color: var(--app-background);
+}
+/* remove icon styling */
+.remove-icon {
+  color: var(--list-color);
+  position: absolute;
+  right: 32.7vw;
+  font-size: 18px;
+  opacity: 0.7;
+  transition: opacity 0.3s;
+  cursor: pointer;
+}
+.remove-icon:hover {
+  opacity: 1; 
+}
+/* check box styling */
+.checkbox {
+  color: var(--list-color);
+  margin-right: 5px;
+  cursor: pointer;
+  opacity: 0.9;
+  transition: opacity 0.3s;
+}
+.checkbox:hover {
+  opacity: 1;
+}
